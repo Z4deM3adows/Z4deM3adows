@@ -10,16 +10,17 @@
 
 ## About me
 
-I work in a SOC environment, protecting AWS, Azure, Microsoft 365 and Google Workspace. My days are alert triage, P1/P2 incident response, threat investigation and helping junior analysts grow. I have been doing this for 3+ years.
-
-Detection engineering is what keeps me curious. I like taking millions of raw log events and writing the rules that turn them into a few alerts worth waking up for. I am always exploring new technologies and learning how attackers use them.
+I work in a SOC environment and enjoy working with cloud and EDR. Writing detection rules is what keeps me curious, and I am always exploring new technologies.
 
 ## What I do
 
-- **SOC operations and management:** alert triage, P1/P2 incident response, threat investigation, escalation, reporting and mentoring
-- **Detection engineering:** MITRE ATT&CK-mapped rules, kill chain correlation, noise reduction and user behavior analytics (UEBA)
-- **Cloud security:** AWS, Azure / Entra ID, Google Workspace and Microsoft 365
-- **Threat intelligence:** IP, domain and GeoIP enrichment, and blocklists from open-source feeds
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/soc-dark.svg"><img src="assets/soc-light.svg" alt="SOC Operations"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/detection-dark.svg"><img src="assets/detection-light.svg" alt="Detection Engineering"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cloud-dark.svg"><img src="assets/cloud-light.svg" alt="Cloud Security"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/edr-dark.svg"><img src="assets/edr-light.svg" alt="EDR"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/intel-dark.svg"><img src="assets/intel-light.svg" alt="Threat Intelligence"></picture>
+</p>
 
 ## Projects
 

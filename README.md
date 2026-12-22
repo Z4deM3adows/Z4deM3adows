@@ -10,16 +10,15 @@
 
 ## About me
 
-I work in a SOC environment and enjoy working with cloud and EDR. Writing detection rules is what keeps me curious, and I am always exploring new technologies.
+I work in a SOC environment and enjoy working with cloud. Writing detection rules and fine-tuning alerts is what keeps me curious, and I am always exploring new technologies.
 
 ## What I do
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/soc-dark.svg"><img src="assets/soc-light.svg" alt="SOC Operations"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/detection-dark.svg"><img src="assets/detection-light.svg" alt="Detection Engineering"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tuning-dark.svg"><img src="assets/tuning-light.svg" alt="Alert Fine-Tuning"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cloud-dark.svg"><img src="assets/cloud-light.svg" alt="Cloud Security"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/edr-dark.svg"><img src="assets/edr-light.svg" alt="EDR"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/intel-dark.svg"><img src="assets/intel-light.svg" alt="Threat Intelligence"></picture>
 </p>
 
 ## Projects

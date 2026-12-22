@@ -44,7 +44,7 @@ Bash automation with Prowler and ScoutSuite that checks IAM roles and cross-acco
 
 ## Tools I use
 
-![Python](https://img.shields.io/badge/Python-1f3a4d?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1f3a4d?style=flat-square&logo=gnubash&logoColor=white) ![ELK Stack](https://img.shields.io/badge/ELK_Stack-1f3a4d?style=flat-square&logo=elastic&logoColor=white) ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-1f3a4d?style=flat-square) ![Prowler](https://img.shields.io/badge/Prowler-1f3a4d?style=flat-square) ![ScoutSuite](https://img.shields.io/badge/ScoutSuite-1f3a4d?style=flat-square) ![VirusTotal](https://img.shields.io/badge/VirusTotal-1f3a4d?style=flat-square&logo=virustotal&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1f3a4d?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-1f3a4d?style=flat-square&logo=rust&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-1f3a4d?style=flat-square&logo=gnubash&logoColor=white) ![ELK Stack](https://img.shields.io/badge/ELK_Stack-1f3a4d?style=flat-square&logo=elastic&logoColor=white)
 
 ---
 
